@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.egg-info/
+dist/
+build/
+*.egg
+.ipynb_checkpoints/
+# Optional editor / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
